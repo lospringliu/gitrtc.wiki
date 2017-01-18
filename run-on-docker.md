@@ -5,4 +5,4 @@
 4. git clone https://github.com/lospringliu/gitrtc.git
 5. cd gitrtc
 6. follow the [document](https://github.com/lospringliu/gitrtc.git) to analyze and / or migrate rtc components to git repositories
-7. important. copy the migrated git repository to somewhere on your server or network
+7. IMPORTANT copy the migrated git repository to somewhere on your server or network
